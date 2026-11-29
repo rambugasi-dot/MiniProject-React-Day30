@@ -1,17 +1,24 @@
 
-function CourseHeader() {
+function CourseHeader({ courseName, moduleName, title, description }) {
   return (
-    <div className="mb-5 sm:mb-6">
+    <div className="mb-6 sm:mb-8">
 
       {/* Breadcrumb */}
-      <p className="text-[11px] sm:text-xs xl:text-sm text-gray-500 mb-1">
-        Kursus: Web Development Fundamentals &gt; Modul 1
+      <p className="text-xs sm:text-sm text-gray-500 mb-2">
+        Kursus: {courseName} &gt; {moduleName}
       </p>
 
       {/* Judul Materi */}
       <h2 className="text-xl sm:text-2xl xl:text-3xl font-bold text-gray-900 leading-tight">
-        Materi 1: Pengenalan HTML & Struktur Dasar Web
+        {title}
       </h2>
+
+      {/* Deskripsi Materi */}
+      {description && (
+        <p className="text-sm sm:text-base text-gray-600 mt-3 leading-relaxed">
+          {description}
+        </p>
+      )}
 
     </div>
   )

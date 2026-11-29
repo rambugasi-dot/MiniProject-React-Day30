@@ -1,35 +1,41 @@
 
+import { Link, NavLink } from 'react-router-dom'
+
 function Navbar() {
+  const menuClass = ({ isActive }) =>
+    isActive
+      ? 'text-teal-700 font-bold border-b-2 border-teal-700 pb-0.5'
+      : 'hover:text-teal-700'
+
   return (
     <nav className="bg-[#f8f0e6] border-b border-gray-300 px-4 sm:px-6 xl:px-8 py-3.5 sm:py-4">
+
       <div className="max-w-6xl xl:max-w-[1280px] mx-auto flex items-center justify-between">
 
-        {/* Logo */}
-        <div className="flex items-center gap-2 sm:gap-3">
+        <Link to="/" className="flex items-center gap-2 sm:gap-3">
+
           <i className="fi fi-br-graduation-cap text-teal-700 text-xl sm:text-2xl"></i>
 
           <h1 className="text-lg sm:text-xl xl:text-2xl font-bold text-gray-900">
             DibiEdu
           </h1>
-        </div>
 
-        {/* Menu Navigasi */}
+        </Link>
+
         <div className="flex items-center gap-3 sm:gap-6 xl:gap-8 text-xs sm:text-sm xl:text-base font-medium text-gray-700">
-          <a href="#" className="hover:text-teal-700">
+
+          <NavLink to="/" end className={menuClass}>
             Home
-          </a>
+          </NavLink>
 
-          <a href="#" className="text-teal-700 font-bold border-b-2 border-teal-700 pb-0.5">
+          <NavLink to="/materi" className={menuClass}>
             Materi
-          </a>
+          </NavLink>
 
-          <a href="#" className="hover:text-teal-700">
-            Tugas
-          </a>
+          <NavLink to="/students" className={menuClass}>
+            Students
+          </NavLink>
 
-          <a href="#" className="hover:text-teal-700">
-            Akun
-          </a>
         </div>
 
       </div>
