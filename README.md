@@ -1,5 +1,9 @@
 # DibiEdu LMS – React Mini Project
 
+**Link Deployment:** https://miniproject-react-day30.netlify.app/
+
+**Link GitHub:** https://github.com/rambugasi-dot/MiniProject-React-Day30.git
+
 ## 1. Project Overview
 
 DibiEdu LMS merupakan aplikasi frontend Learning Management System (LMS) sederhana yang dikembangkan menggunakan React.js.
