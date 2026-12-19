@@ -14,7 +14,17 @@ function Navbar() {
 
         <Link to="/" className="flex items-center gap-2 sm:gap-3">
 
-          <i className="fi fi-br-graduation-cap text-teal-700 text-xl sm:text-2xl"></i>
+          <svg
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="2"
+          className="w-5 h-5 sm:w-6 sm:h-6 text-teal-700"
+          >
+          <path d="m2 10 10-5 10 5-10 5-10-5Z" />
+          <path d="M6 12v5c4 3 8 3 12 0v-5M22 10v6" />
+          </svg>
 
           <h1 className="text-lg sm:text-xl xl:text-2xl font-bold text-gray-900">
             DibiEdu
